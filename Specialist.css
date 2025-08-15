@@ -1,0 +1,40 @@
+.specialist-container {
+  padding: 40px;
+  font-family: 'Segoe UI', sans-serif;
+  max-width: 800px;
+  margin: auto;
+}
+
+.specialist-container h2 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 30px;
+}
+
+.specialist-table {
+  width: 100%;
+  border-collapse: collapse;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+}
+
+.specialist-table th,
+.specialist-table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: center;
+  font-size: 15px;
+}
+
+.specialist-table th {
+  background-color: #3498db;
+  color: white;
+  font-weight: 600;
+}
+
+.specialist-table tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+.specialist-table tr:hover {
+  background-color: #eaf2f8;
+}

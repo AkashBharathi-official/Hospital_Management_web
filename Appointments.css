@@ -1,0 +1,28 @@
+/* Appointments.css */
+.appointments-container {
+  max-width: 700px;
+  margin: auto;
+  padding: 2rem;
+  background-color: #f9fcff;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #d0e0f0;
+}
+
+.appointments-container h2 {
+  margin-bottom: 1rem;
+  color: #0077cc;
+  text-align: center;
+}
+
+.appointments-container ul {
+  list-style: none;
+  padding: 0;
+}
+
+.appointments-container li {
+  background: #eaf6ff;
+  margin-bottom: 1rem;
+  padding: 1rem;
+  border-left: 5px solid #0077cc;
+  border-radius: 5px;
+}

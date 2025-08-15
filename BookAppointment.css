@@ -1,0 +1,56 @@
+.appointment-container {
+  max-width: 700px;
+  margin: auto;
+  padding: 2rem;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 0 12px rgba(0,0,0,0.1);
+}
+
+select, input[type="date"] {
+  width: 100%;
+  margin: 10px 0;
+  padding: 8px;
+  font-size: 1rem;
+}
+
+button {
+  padding: 10px 16px;
+  background-color: #0a6228;
+  border: none;
+  color: white;
+  margin-top: 10px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+h3 {
+  margin-top: 30px;
+}
+
+.appointments-table {
+  width: 100%;
+  margin-top: 15px;
+  border-collapse: collapse;
+}
+
+.appointments-table th,
+.appointments-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+.appointments-table th {
+  background-color: #f2f2f2;
+}
+
+button {
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
